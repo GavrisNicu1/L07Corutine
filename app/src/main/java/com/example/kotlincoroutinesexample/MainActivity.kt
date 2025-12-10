@@ -42,7 +42,6 @@ class MainActivity : AppCompatActivity() {
                 R.drawable.img7,
                 R.drawable.img8,
                 R.drawable.img9,
-
             )
             withContext(Dispatchers.Main) {
                 for (i in 0..9) {
