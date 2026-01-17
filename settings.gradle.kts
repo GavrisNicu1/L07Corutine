@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "KotlinCoroutinesExample"
+rootProject.name = "L07Corutine"
 include(":app")
